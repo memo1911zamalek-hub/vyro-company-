@@ -14,7 +14,7 @@
     const list=D.works.filter(w=>cat==='الكل'||w.category===cat);
     if(!list.length){$('#grid').innerHTML='<p class="empty">لا توجد أعمال في هذا القسم بعد.</p>';return}
     $('#grid').innerHTML=list.map(w=>`<article class="card">
-      <img class="thumb" style="--c:${esc(w.color||'#2b3bff')}" ${w.image?`src="${esc(w.image)}" data-full="${esc(w.image)}"`:'src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="'} alt="${esc(w.title)}" loading="lazy">
+      <img class="thumb" style="" ${w.image?`src="${esc(w.image)}" data-full="${esc(w.image)}"`:'src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="'} alt="${esc(w.title)}" loading="lazy">
       <div class="meta"><div><strong>${esc(w.title)}</strong><br><small>${esc(w.category)}</small></div>
       <button class="like" data-id="${w.id}" aria-pressed="${!!liked[w.id]}" aria-label="إعجاب">${liked[w.id]?'♥':'♡'} <span>${(w.likes||0)+(liked[w.id]?1:0)}</span></button></div></article>`).join('');
   }

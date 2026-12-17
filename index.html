@@ -5,25 +5,37 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VYRO | تصاميم وهويات بصرية وإعلانات</title>
 <meta name="description" content="معرض أعمال VYRO: هويات بصرية، إعلانات، وتصميم منتجات وبراندات.">
+<meta name="theme-color" content="#0b0820">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Tajawal:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Tajawal:wght@400;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
-  <nav><span class="logo">VYRO</span><a class="btn ghost" href="#contact">تواصل معي</a></nav>
-  <header class="hero"><h1>VYR<i>O</i></h1><p id="tagline"></p></header>
+  <nav><a class="logo" href="#"><img src="logo.svg" alt=""><span>VYRO</span></a><a class="btn ghost" href="#contact">تواصل معي</a></nav>
+  <header class="hero">
+    <div><h1>VYRO</h1><p id="tagline"></p>
+      <div class="acts"><a class="btn" href="#works">شاهد الأعمال</a><a class="btn ghost" href="#contact">اطلب تصميم</a></div></div>
+    <div class="scene" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
+      <div class="tilt" id="tilt"><div class="cube"><b>V</b><b>Y</b><b>R</b><b>O</b><b>✦</b><b>◆</b></div></div></div>
+  </header>
+</div>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+<div class="wrap">
+  <h2 class="t" id="works">أعمالي</h2>
   <div class="filters" id="filters" role="group" aria-label="تصنيف الأعمال"></div>
   <main class="grid" id="grid"></main>
 </div>
-<section class="contact" id="contact"><div class="wrap">
-  <h2>عندك فكرة؟ نحولها لتصميم</h2>
+<section class="contact" id="contact"><div class="wrap"><div class="cbox">
+  <h2>عندك فكرة؟ نحولها لتصميم يلفت الأنظار</h2>
   <p>اختار نوع التصميم وابعتلي على واتساب مباشرة.</p>
   <div class="types" id="types"></div>
   <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">ابدأ المحادثة على واتساب</a>
-</div></section>
+</div></div></section>
 <footer>© <span id="yr"></span> VYRO. جميع الحقوق محفوظة.</footer>
 <dialog id="lb"><img alt=""></dialog>
 <script src="app.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>
